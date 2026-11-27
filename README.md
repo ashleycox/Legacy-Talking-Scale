@@ -303,3 +303,11 @@ reference mean `load`, reference noise span `ls`, movement between loaded means
 `lm`, and the tentative `candidate` factor. All spans and movements are in ADC
 counts. A candidate is not applied or saved until validation and EEPROM readback
 pass.
+
+## License
+
+The talking scale software is licensed under the GNU General Public License, version 3 (`GPL-3.0-only`). See [LICENSE](LICENSE) for the full terms.
+
+## Support
+
+If you found the talking scale software useful and you’d like to support my work, you can [make a donation](https://www.paypal.com/donate/?hosted_button_id=WMLX4PLED9PRE). There’s no pressure or hard sell. I also welcome code contributions.
